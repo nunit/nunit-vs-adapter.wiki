@@ -1,6 +1,6 @@
 * [[General Developer Wiki|http://github.com/nunit/dev/wiki]]
 
-* [[VS Adapter Introduction|Introduction]]
+* [[VS Adapter Introduction|NUnit-Test-Adapter-for-Visual-Studio-2012-and-2013]]
 
 * [[VS Adapter Roadmap|Roadmap]]
   
