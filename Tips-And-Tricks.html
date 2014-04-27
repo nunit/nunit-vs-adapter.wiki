@@ -12,7 +12,7 @@ Add a key at "Software\nunit.org\VSAdapter" named
 UseShadowCopy
 </code>  </p>
 
-<p>A value of 1 enables, 0 disables.
+<p>A DWORD value of 1 enables, 0 disables.
 If the value is not present the default is 0, disabled.</p>
 
 <h2>Changing the behaviour of KeepEngineRunning</h2>
@@ -28,7 +28,7 @@ and is named<br />
 UseVsKeepEngineRunning
 </code>  </p>
 
-<p>A value of 1 makes the adapter follow the setting, a value of 0 makes it ignore it, and the adapter will always shut down the execution engine after a run.</p>
+<p>A DWORD value of 1 makes the adapter follow the setting, a value of 0 makes it ignore it, and the adapter will always shut down the execution engine after a run.</p>
 
 <p>Note:  This is not fully tested yet, and some instances of VS 2013 doesn't seem to react to this setting.  For these cases the test engine will be shut down.</p>
 
@@ -47,4 +47,4 @@ and is named
 Verbosity
 </code>  </p>
 
-<p>A value of 0 - which is the default value, means short format, a value of 1 means full verbosity.</p>
+<p>A DWORD value of 0 - which is the default value, means short format, a value of 1 means full verbosity.</p>

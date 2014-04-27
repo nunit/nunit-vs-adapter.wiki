@@ -1,0 +1,67 @@
+<h2>Introduction</h2>
+
+<p>There are two purposes for building the adapter, one is for creating the packages for a  release - which is what this page is about, the other is for creating whatever you need for debugging or testing purposes.  For the latter, see [How to build and debug the adapter]</p>
+
+<p>The procedure described here is for those people who need to release a new version of the adapter.</p>
+
+<h2>Preparing the source code</h2>
+
+<h4>Versioning</h4>
+
+<p>The version numbers follow the basic principles of <a href="http://semver.org/">semantic versioning</a>. 
+(The fourth number is used for debug versions under development, and will always be 0 for release versions.)</p>
+
+<p>The version numbers have to be edited in the following files, and should match:</p>
+
+<ul>
+<li><strong>Assemblyinfo.cs</strong>,  found in the NUnitTestAdapter project
+-- change both file and assembly version number</li>
+<li><strong>source.extensions.vsixmanifest</strong>, found under the NUnitTestAdapterInstall project
+-- change Version tag</li>
+<li><strong>nunit-vs-adapter.build</strong>, found under the Solution Items folder. -- change the version number, but only use the two first digits.</li>
+<li><strong>license.rtf</strong>, found under the NUNitTestAdapterInstall project.  If the major/minor number has changed, update that here, 2nd line. If year is changed, update copyright years accordingly. </li>
+</ul>
+
+<h2>Build</h2>
+
+<p>Build a release version, AnyCPU.</p>
+
+<h2>Packaging</h2>
+
+<p>Use NAnt and use the package target
+<code>
+NAnt package
+</code>
+Run this from the solutionroot folder</p>
+
+<p>The resulting files can be found in the "package" folder.</p>
+
+<p>The four files of interest is:
+<strong>NUnitVisualStudioTestAdapter-1.1.vsix</strong>  This is the extension for Visual Studio, which is to be uploaded to the <a href="http://visualstudiogallery.msdn.microsoft.com/6ab922d0-21c0-4f06-ab5f-4ecd1fe7175d">Visual Studio Gallery</a>. </p>
+
+<p><strong>NUnitVisualStudioTestAdapter-1.1.zip</strong>  This is a zipped package for use with TFS Server Builds when you don't use the NuGet package in your solution. See  [this blog] for more inforamtion. 
+<strong>NUnitVisualStudioTestAdapter-1.1.nupkg</strong> This is the NuGet package, which is uploaded to <a href="http://www.nuget.org/packages/NUnitTestAdapter/">Nuget for the adapter</a>
+<strong>NUnitVisualStudioTestAdapterAndFramework-1.1.nupkg</strong> This is a NuGet package which includes the NUnit 2.6.3 framework, uploaded to <a href="http://www.nuget.org/packages/NUnitTestAdapter.WithFramework/">Nuget for the adapter with framework</a>   </p>
+
+<h2>Prerequisites</h2>
+
+<p><strong>Visual Studio 2013</strong>
+You need Visual Studio 2013.  We use the ultimate edition, but it should be enough with the premium edition.  (I will probably work with both the Pro or the Express editions too, but we haven't tried them).  The latest 1.1 version is built using Update 2 RC. </p>
+
+<p><strong>Visual Studio 2013 SDK</strong><br />
+You need this to work with the vsix.  Download from <a href="http://www.microsoft.com/en-us/download/details.aspx?id=40758">http://www.microsoft.com/en-us/download/details.aspx?id=40758</a></p>
+
+<p><strong>NAnt</strong>
+Download from <a href="http://nant.sourceforge.net/">http://nant.sourceforge.net/</a>.  We use the 0.92 version.</p>
+
+<p><strong>Nuget</strong>
+You need the nuget.exe in your path.  Download the exe from <a href="http://nuget.codeplex.com/downloads/get/784779">http://nuget.codeplex.com/downloads/get/784779</a>.  We use the 2.8 version</p>
+
+<p><strong>VS2012 Testplatform object model</strong>
+You need to have this around, the adapter and the testproject refers to this.  The easist way to get it, is to have VS2012 installed and get it from there. 
+It is located at a location similar to "C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\CommonExtensions\Microsoft\TestWindow" and is named Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+You might need to fix up these references if the locations doesn't match what has been used.</p>
+
+<h2>Documentation</h2>
+
+<p>The adapter relase notes should be updated.  The file can be found in the github wiki repository (<a href="https://github.com/nunit/nunit-vs-adapter.wiki.git">https://github.com/nunit/nunit-vs-adapter.wiki.git</a>), and the file is named <strong>vsTestAdapterReleaseNotes.html</strong></p>

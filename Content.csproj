@@ -72,6 +72,9 @@
     <None Include="_Sidebar.md" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="How-to-build-and-package-a-release.html">
+      <DependentUpon>How-to-build-and-package-a-release.md</DependentUpon>
+    </Content>
     <Content Include="Tips-And-Tricks.html">
       <DependentUpon>Tips-And-Tricks.md</DependentUpon>
     </Content>
