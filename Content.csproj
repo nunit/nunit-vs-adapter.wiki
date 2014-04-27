@@ -34,6 +34,7 @@
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -54,6 +55,7 @@
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
     <None Include="Home.md" />
+    <None Include="How-to-build-and-package-a-release.md" />
     <None Include="Introduction.md" />
     <None Include="NUnit-Test-Adapter-for-Visual-Studio-2012-and-2013.md" />
     <None Include="Properties\Settings.settings">
@@ -66,9 +68,13 @@
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
     <None Include="Roadmap.md" />
+    <None Include="Tips-And-Tricks.md" />
     <None Include="_Sidebar.md" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Tips-And-Tricks.html">
+      <DependentUpon>Tips-And-Tricks.md</DependentUpon>
+    </Content>
     <Content Include="vsTestAdapter.html" />
     <Content Include="vsTestAdapterLicense.html" />
     <Content Include="vsTestAdapterReleaseNotes.html" />
