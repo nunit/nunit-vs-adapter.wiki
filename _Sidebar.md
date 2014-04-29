@@ -9,3 +9,5 @@
 * [[How to build and debug the adapter]]
 
 * [[How to build and package a release]]
+
+* [[Tips And Tricks]]
