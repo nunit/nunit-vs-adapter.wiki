@@ -1,5 +1,7 @@
 #### Version 1.1
 
+Status:  Released
+
 | Feature             | Assigned | Status       |
 |---------------------|----------|--------------|
 | Support VS 2012.4   | Terje    | Works in 1.0 |
@@ -9,11 +11,16 @@
 | Collected bugfixes  | Terje    | Released     |
 
 #### Version 1.2
+
+Status:  In Progress, ETA July/August 2014
+
 | Feature             | Assigned | Status       |
 |---------------------|----------|--------------|
 | Collected bugfixes  | Terje    | In Progress  |
 
 #### Version 2.0
+
+Status:  Not started, ETA:  Aligned with NUnit 3.0 release 
 
 | Feature             | Assigned | Status       |
 |---------------------|----------|--------------|
