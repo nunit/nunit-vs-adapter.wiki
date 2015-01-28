@@ -1,8 +1,15 @@
 # #NUnit Test Adapter for Visual Studio 2012 and 2013# #
 
-The NUnit Test Adapter allows you to run NUnit tests inside Visual Studio. The current release, version 1.0, is designed to work with Studio 2012 (All updates), and with Visual Studio 2013 (All updates including Update 2 CTP2 checked March 2014). Some features are not available under the RTM.
+The NUnit Test Adapter allows you to run NUnit tests inside Visual Studio. The current release, version 1.2, is designed to work with Studio 2012 (All updates), and with Visual Studio 2013 (All updates including Update 4 checked Sept 2014). The nuget adapter version also works for the VS 2015 preview CTPs. 
+
 
 Note that Releases of Visual Studio prior to VS 2012 did not have the ability to directly run tests built with Open Source testing frameworks like NUnit.
+
+Note that it doesn't work with VS Express, users of VS Express could use the [VS Community Edition](http://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx) instead which supports 3rd party adapters like NUnit.
+
+Note that some features like traits are not available under VS 2012 RTM. 
+
+A preview VSIX adapter for VS 2015 CTPs are available at [BinTray](https://bintray.com/nunit/NUnitAdapter/NUnitAdapter/view). 
 
 ## Installation ##
 
