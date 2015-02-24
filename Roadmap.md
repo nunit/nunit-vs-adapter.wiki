@@ -12,11 +12,19 @@ Status:  Released
 
 #### Version 1.2
 
-Status:  In Progress, ETA July/August 2014
+Status:  Released
 
 | Feature             | Assigned | Status       |
 |---------------------|----------|--------------|
+| Collected bugfixes  | Terje    | Released  |
+
+#### Version 1.4
+
+Status: In progress, (Previews on bintray)
+| Feature             | Assigned | Status       |
+|---------------------|----------|--------------|
 | Collected bugfixes  | Terje    | In Progress  |
+| Support VS 2015     | Terje    | In progress  |
 
 #### Version 2.0
 
