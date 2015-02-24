@@ -21,6 +21,7 @@ Status:  Released
 #### Version 1.4
 
 Status: In progress, (Previews on bintray)
+
 | Feature             | Assigned | Status       |
 |---------------------|----------|--------------|
 | Collected bugfixes  | Terje    | In Progress  |
