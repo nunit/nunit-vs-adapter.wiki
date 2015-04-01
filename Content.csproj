@@ -75,6 +75,9 @@
     <Content Include="How-to-build-and-package-a-release.html">
       <DependentUpon>How-to-build-and-package-a-release.md</DependentUpon>
     </Content>
+    <Content Include="NUnit-Test-Adapter-for-Visual-Studio-2012-and-2013.html">
+      <DependentUpon>NUnit-Test-Adapter-for-Visual-Studio-2012-and-2013.md</DependentUpon>
+    </Content>
     <Content Include="Tips-And-Tricks.html">
       <DependentUpon>Tips-And-Tricks.md</DependentUpon>
     </Content>

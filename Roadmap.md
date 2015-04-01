@@ -12,16 +12,25 @@ Status:  Released
 
 #### Version 1.2
 
-Status:  In Progress, ETA July/August 2014
+Status:  Released, September 2014
 
 | Feature             | Assigned | Status       |
 |---------------------|----------|--------------|
-| Collected bugfixes  | Terje    | In Progress  |
+| Collected bugfixes  | Terje    | Released     |
 
 #### Version 2.0
 
-Status:  Not started, ETA:  Aligned with NUnit 3.0 release 
+Status:  Released, April 2015 
 
 | Feature             | Assigned | Status       |
 |---------------------|----------|--------------|
-| Use NUnit 3.0       |          | 
+| Use NUnit 2.6.4     |          |  Released    |
+| Support VS 2015     |          |  Released    |
+
+#### Version 3.0
+
+Status:  In progress, ETA April 2015 
+
+| Feature             | Assigned | Status       |
+|---------------------|----------|--------------|
+| Use NUnit 3.0       |          | In Progress  |

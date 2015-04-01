@@ -1,4 +1,4 @@
-# #NUnit Test Adapter for Visual Studio 2012 and 2013# #
+# #NUnit Test Adapter for Visual Studio 2012, 2013 and 2015# #
 
 The NUnit Test Adapter allows you to run NUnit tests inside Visual Studio. The current release, version 1.0, is designed to work with Studio 2012 (All updates), and with Visual Studio 2013 (All updates including Update 2 CTP2 checked March 2014). Some features are not available under the RTM.
 
@@ -13,7 +13,7 @@ From version 0.95 there are two ways of installing the adapter within Visual Stu
 
 To install the NUnit Test Adapter using the Extension Manager, follow these steps:
 
-1. From within Visual Studio 2012 or 2013, select Tools | Extension Manager.
+1. From within Visual Studio (>=2012), select Tools | Extension Manager.
 1. In the left panel of the Extension Manager, select Online Extensions.
 1. Locate (search for) the NUnit Test Adapter in the center panel and highlight it.
 1. Click 'Download' and follow the instructions.
@@ -61,7 +61,6 @@ Parametrized tests, like NUnits data driven tests, will show up as seperate test
 ## Known Problems ##
 
 1. There is no test status in Visual Studio corresponding to NUnit's Inconclusive result, so tests with this result are reported as Not Run. Click on the individual test to see the result.
-1. Grouping by fixture is not yet available.in Visual Studio.
 1. Theories are reported as individual cases, rather as a single unit.
 1. Startup performance is substantially improved but is still slower than using NUnit directly.
 1. A VSIX adapter of older version will be used regardless of version of NuGet adapter.
