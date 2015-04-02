@@ -34,18 +34,34 @@ Use NAnt and use the package target
 ```
 NAnt package
 ```
-Run this from the solutionroot folder
+Run this from the solution root folder
 
-The resulting files can be found in the "package" folder.
+The resulting files can be found in the "package" folder:
 
-The four files of interest is:
-**NUnitVisualStudioTestAdapter-1.1.vsix**  This is the extension for Visual Studio, which is to be uploaded to the [Visual Studio Gallery]. 
+  * **NUnitVisualStudioTestAdapter-[VERSION].vsix**  This is the extension for Visual Studio, which is uploaded to the [Visual Studio Gallery]. 
 
-**NUnitVisualStudioTestAdapter-1.1.zip**  This is a zipped package for use with TFS Server Builds when you don't use the NuGet package in your solution. See  [this blog] for more inforamtion. 
-**NUnitVisualStudioTestAdapter-1.1.nupkg** This is the NuGet package, which is uploaded to [Nuget for the adapter]
-**NUnitVisualStudioTestAdapterAndFramework-1.1.nupkg** This is a NuGet package which includes the NUnit 2.6.3 framework, uploaded to [Nuget for the adapter with framework]   
+  * **NUnitVisualStudioTestAdapter-[VERSION].zip**  This is a zipped package for use with TFS Server Builds when you don't use the NuGet package in your solution. See  [this blog] for more information. 
 
+  * **NUnitVisualStudioTestAdapter-[VERSION].nupkg** This is the NuGet package, which is uploaded to [Nuget for the adapter]
 
+  * **NUnitVisualStudioTestAdapterAndFramework-[VERSION].nupkg** This is a NuGet package which includes the NUnit 2.6.3 framework, uploaded to [Nuget for the adapter with framework]   
+
+####Publishing the Release
+
+1. Create a release on GitHub. Few people use this directly, but it is the benchmark release and provides an archive of all past releases, so we do this first. Github will automatically create zip and tar files containing the source. In addition, upload all four packages created above as a part of the release.
+
+2. Upload the vsix package to the [Visual Studio Gallery] using the NUnitDeveloper account. If you don't have access to that account, ask one of the committers with access to do the upload for you.
+
+3. Upload the two nuget packages to nuget.org. You use your own account for this but you must have been pre-authorized in order for it to work. If you are not authorized, ask a committer with access to do it for you.
+
+4. Update the documentation pages in this wiki as needed. This will usually affect the [[VS Adapter Introduction|NUnit-Test-Adapter-for-Visual-Studio-2012-and-2013]] page. In order to do this quickly after publishing the packages, you may want to clone the wiki repository and prepare the update in advance.
+
+5. Update the website as needed. The website is maintained in the [nunit.org repository] to which all committers have access. You should create a branch like 'release-n.n' and make the necessary changes there. There are three vsAdapterXxxxx files that will probably require updating. Create a pull request to merge your changes into the master branch. For rapid publication, you should create the PR and have it reviewed in advance, performing the merge after the packages are published.
+
+#####Notes:
+  * Publishing the release requires access to various online accounts, which are mentioned above. For obvious reasons, the passwords are not provided. Contact Charlie or Terje if you need this access.
+  * The website and wiki contain duplicate information at this time. In future, the duplication will be eliminated.
+  * When a change is merged into the nunit.org master branch, one of the project leaders uploads it manually to the web site. This will be automated in the future.
 
 Prerequisites
 -----
@@ -83,3 +99,4 @@ The adapter relase notes should be updated.  The file can be found in the github
 [Visual Studio Gallery]:http://visualstudiogallery.msdn.microsoft.com/6ab922d0-21c0-4f06-ab5f-4ecd1fe7175d
 [Nuget for the adapter]:http://www.nuget.org/packages/NUnitTestAdapter/
 [Nuget for the adapter with framework]:http://www.nuget.org/packages/NUnitTestAdapter.WithFramework/
+[nunit.org repository]:http://github.com/nunit/nunit.org
