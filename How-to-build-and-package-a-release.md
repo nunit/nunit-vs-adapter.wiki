@@ -87,13 +87,16 @@ It is located at a location similar to "C:\Program Files (x86)\Microsoft Visual 
 
 Github
 ------
-Close the Milestone
-Draft and publish a Release, named like "Version 2.0".  Add all the binaries to the same release.  Tag the release like V2.0
+1) Close the Milestone
+
+2) Draft and publish a Release, named like "Version 2.0".  Add all the binaries to the same release.  Tag the release like V2.0
 
 Documentation
 ------
-The adapter relase notes should be updated.  
+The adapter release notes should be updated.  
+
 The file is named **vsTestAdapterReleaseNotes.html**, and is found under Docs/2.6.4 in the nunit.org repository, branch "vs-adapter-2.0"
+
 Also check that the files **vsTestAdapterLicense.html** and **vsTestAdapterReleaseNotes.html** is up to date.
 
 
