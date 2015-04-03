@@ -85,9 +85,16 @@ It is located at a location similar to "C:\Program Files (x86)\Microsoft Visual 
 1. 1. You might need to fix up these references if the locations doesn't match what has been used.
 
 
+Github
+------
+Close the Milestone
+Draft and publish a Release, named like "Version 2.0".  Add all the binaries to the same release.  Tag the release like V2.0
+
 Documentation
 ------
-The adapter relase notes should be updated.  The file can be found in the github wiki repository (<https://github.com/nunit/nunit-vs-adapter.wiki.git>), and the file is named **vsTestAdapterReleaseNotes.html**
+The adapter relase notes should be updated.  
+The file is named **vsTestAdapterReleaseNotes.html**, and is found under Docs/2.6.4 in the nunit.org repository, branch "vs-adapter-2.0"
+Also check that the files **vsTestAdapterLicense.html** and **vsTestAdapterReleaseNotes.html** is up to date.
 
 
 
