@@ -10,4 +10,6 @@
 
 * [[How to build and package a release]]
 
+* [[Usage of labels]]
+
 * [[Tips And Tricks]]
